@@ -1,6 +1,6 @@
 // Owner settings. Guests cannot choose or upload music or photos.
 window.INVITATION_CONFIG = {
- rsvpEmail: 'nadun1234rath@gmail.com',
+ rsvpEmail: 'nawajamihikelum07@gmail.com',
  siteUrl: 'https://kavish-senali-invite-sample.hopefullemur1.chatgpt.site/',
  // Google Apps Script web app URL for RSVP replies (see RSVP-SHEET-SETUP.txt). Empty = email.
  // Old sheet script (disabled): https://script.google.com/macros/s/AKfycbx4Z-AR4WMEaezzbeOj-9rffqdB7FY2455BGsXS5It6SSHnY8nwvsMOAEigued-fs99PA/exec
