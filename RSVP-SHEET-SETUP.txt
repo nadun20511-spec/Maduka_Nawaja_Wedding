@@ -1,0 +1,30 @@
+RSVP replies -> Google Sheet + Email
+
+1. sheets.google.com eke aluth sheet ekak hadanna (Madhuka & Nawaja RSVP).
+2. Palaweni tab eke 1 row eka: Timestamp | Name | Email | Attendance | Guests | Message
+3. Yatin + obala deweni tab ekak hadanna. Nama: Settings
+   Eke A1 cell eke mail ganna ona address eka liyanna.
+4. Extensions > Apps Script. Thiyena code eka makala meka paste karala Save karanna:
+
+function doPost(e) {
+  const d = JSON.parse(e.postData.contents);
+  const safe = v => String(v || '').replace(/^[=+\-@]/, "'$&");
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const row = [d.timestamp, d.name, d.email, d.attendance, d.guests, d.message];
+  ss.getSheets()[0].appendRow(row.map(safe));
+  const to = ss.getSheetByName('Settings').getRange('A1').getValue();
+  MailApp.sendEmail(String(to).trim(), 'Wedding RSVP - Madhuka & Nawaja',
+    'Name: ' + d.name + '\nEmail: ' + d.email + '\nAttendance: ' + d.attendance +
+    '\nGuests: ' + d.guests + '\nMessage: ' + d.message);
+  return ContentService.createTextOutput('ok');
+}
+
+5. Deploy > New deployment > (gear) Web app.
+   Execute as: Me. Who has access: Anyone. Deploy.
+6. Authorize access illuwoth oyage Google account eka thorala Allow karanna.
+   "Google hasn't verified this app" awoth: Advanced > Go to ... (unsafe). Meka oyage ma code eka.
+7. Web app URL eka (/exec walin iwara wena) copy karala config.js eke
+   sheetUrl: '' athulata paste karanna. File eka ayeth upload karanna.
+8. Test RSVP ekak yawala sheet ekata saha mail ekata awada balanna.
+
+Passe mail eka wenas karanna: Settings tab eke A1 wenas karanna witharai.

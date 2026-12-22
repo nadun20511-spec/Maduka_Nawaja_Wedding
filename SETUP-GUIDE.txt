@@ -1,0 +1,41 @@
+MADHUKA & NAWAJA — SONG එක දාගන්න විදිහ
+
+පළමුව ZIP එක Extract All කරන්න. ZIP එක ඇතුළෙන්ම index.html open නොකරන්න.
+
+1. එක shared song එකක් දාන්න
+
+- ඔබගේ MP3 file එක music folder එකට copy කර song.mp3 ලෙස නම් කරන්න.
+- config.js file එක Notepad හෝ text editor එකකින් open කරන්න.
+- music line එක මෙහෙම වෙනස් කරන්න:
+
+  music: { src: 'music/song.mp3', title: 'Our wedding song' }
+
+- Save කරන්න. index.html browser එකෙන් නැවත open/refresh කරන්න.
+- Visitorsලාට වෙනත් song තෝරන්න බැහැ. ඔබ දාපු එකම song එක play/pause කරන්න පුළුවන්.
+- Browser එකේ audio permission නිසා Open invitation click කළ පසුව music play වේ.
+  එය නතර වුණොත් Music button එකේ player එකෙන් Play ඔබන්න.
+- M4A file එකක් නම් filename එක song.m4a ලෙසත් src එක music/song.m4a ලෙසත් දාන්න.
+- Song එකක් තවම දාලා නැති නිසා මෙම ZIP එකේ Music button එක සඟවා ඇත.
+
+3. Live link එකට දාන්න
+
+- ඔබ download කළ files edit කළාම දැනට පවතින live link එක ස්වයංක්‍රීයව වෙනස් වෙන්නේ නැහැ.
+- Song එක මෙතැන chat එකට upload කරන්න, නැත්නම් ඔබ වෙනස් කළ website folder එක ZIP කර එවන්න.
+  එවිට දැනට ඇති live invitation එක update කරන්න පුළුවන්.
+- ඔබ වෙනත් hosting සේවාවක් භාවිතා කරනවා නම් index.html සහ අනෙක් සියලු files/folders එකම folder structure එකෙන් upload කරන්න.
+- config.js එකේ email address සහ siteUrl අනවශ්‍යව වෙනස් නොකරන්න.
+
+4. RSVP
+
+- Recipient: nadun1234rath@gmail.com
+- RSVP email සඳහා internet අවශ්‍යයි. FormSubmit activation email එක recipient විසින් එක් වරක් confirm කළ යුතුයි.
+- Local file එකෙන් RSVP දාන්න නම් එහි online RSVP link එක භාවිතා කරන්න.
+- Inbox delivery තවම තහවුරු කර නැහැ.
+
+5. Logo සහ animation
+
+- Website එකේ logo එකේ cream box එක නොපෙනීමට blend treatment එකක් තිබේ.
+- Image tool usage limit නිසා සැබෑ transparent PNG එකක් generate කර නැහැ; mn-logo.jpg මුල් source එකයි.
+- Hearts animation එක reduced-motion setting එකක් ඇති devices වල නවතී.
+
+සටහන: config.js edit කරන විට JavaScript quotes, brackets සහ commas මකන්න එපා.
