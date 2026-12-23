@@ -64,8 +64,7 @@ form.addEventListener('submit',event=>{
   '👤 *Name:* '+value('Guest name')+'\n'+
   (coming?'✅ *Attending:* Joyfully Yes! 🥳\n👨‍👩‍👧 *Guests:* '+value('Number of guests')
          :'❌ *Attending:* Sorry, can’t make it 😔')+
-  (note?'\n\n💌 *Message:*\n'+note:'')+
-  '\n\n🤍 Congratulations! 🕊️';
+  (note?'\n\n💌 *Message:*\n'+note:'');
  document.getElementById('submit-status').textContent='Please press Send in WhatsApp.';
  location.href='https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(text);
 },true);
