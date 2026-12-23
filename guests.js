@@ -36,7 +36,7 @@
   if(unlocked){openManager();return;}
   $('pin-input').value='';$('pin-error').textContent='';pin.showModal();
  }));
- $('admin-button').hidden=!params.has('admin');
+ document.querySelectorAll('[data-guest-manager]').forEach(button=>button.hidden=!params.has('admin'));
  $('pin-submit').addEventListener('click',unlock);
  $('pin-input').addEventListener('keydown',event=>{if(event.key==='Enter')unlock();});
  document.querySelectorAll('.guest-dialog [data-close]').forEach(button=>button.addEventListener('click',()=>button.closest('dialog').close()));
