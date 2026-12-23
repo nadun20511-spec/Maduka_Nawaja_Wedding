@@ -55,7 +55,17 @@ form.addEventListener('submit',event=>{
  event.preventDefault();event.stopImmediatePropagation();
  if(!form.checkValidity()){form.reportValidity();return;}
  const value=name=>form.elements[name].disabled?'0':form.elements[name].value.trim();
- const text='Wedding RSVP 💐\nName: '+value('Guest name')+'\nAttendance: '+value('Attendance')+'\nGuests: '+value('Number of guests')+'\nMessage: '+value('Message');
+  const coming=value('Attendance')==='Joyfully attending';
+ const note=value('Message');
+ const text='💐✨ *WEDDING RSVP* ✨💐\n'+
+  '💍 *Madhuka & Nawaja* 💍\n'+
+  '🗓️ 20 January 2027\n'+
+  '━━━━━━━━━━━━━━\n\n'+
+  '👤 *Name:* '+value('Guest name')+'\n'+
+  (coming?'✅ *Attending:* Joyfully Yes! 🥳\n👨‍👩‍👧 *Guests:* '+value('Number of guests')
+         :'❌ *Attending:* Sorry, can’t make it 😔')+
+  (note?'\n\n💌 *Message:*\n'+note:'')+
+  '\n\n🤍 Congratulations! 🕊️';
  document.getElementById('submit-status').textContent='Please press Send in WhatsApp.';
  location.href='https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(text);
 },true);
