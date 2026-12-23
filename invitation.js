@@ -49,7 +49,7 @@ if(typeof IntersectionObserver!=='undefined'){
  document.querySelectorAll('#invitation > section[id]').forEach(section=>observer.observe(section));
 }
 // RSVP to WhatsApp
-const WHATSAPP_NUMBER='94716730191';
+const WHATSAPP_NUMBER='947552201714';
 document.getElementById('guest-email').required=false;
 form.addEventListener('submit',event=>{
  event.preventDefault();event.stopImmediatePropagation();
