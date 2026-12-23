@@ -48,3 +48,14 @@ if(typeof IntersectionObserver!=='undefined'){
  const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(!entry.isIntersecting)return;sectionLinks.forEach(link=>{const current=link.getAttribute('href')==='#'+entry.target.id;link.classList.toggle('active',current);if(current)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});});},{rootMargin:'-15% 0px -50% 0px'});
  document.querySelectorAll('#invitation > section[id]').forEach(section=>observer.observe(section));
 }
+// RSVP to WhatsApp
+const WHATSAPP_NUMBER='94716730191';
+document.getElementById('guest-email').required=false;
+form.addEventListener('submit',event=>{
+ event.preventDefault();event.stopImmediatePropagation();
+ if(!form.checkValidity()){form.reportValidity();return;}
+ const value=name=>form.elements[name].disabled?'0':form.elements[name].value.trim();
+ const text='Wedding RSVP 💐\nName: '+value('Guest name')+'\nAttendance: '+value('Attendance')+'\nGuests: '+value('Number of guests')+'\nMessage: '+value('Message');
+ document.getElementById('submit-status').textContent='Please press Send in WhatsApp.';
+ location.href='https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(text);
+},true);
