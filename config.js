@@ -8,7 +8,7 @@ window.INVITATION_CONFIG = {
  // Passcode for the Guest Manager.
  adminPasscode: 'Nadun@104',
   gallery: [
-  { src: 'photos/photo1.jpg' },
+  { src: 'photos/photo-1.jpg' },
   { src: 'gallery/photo2.jpg' },
   { src: 'gallery/photo3.jpg' },
   { src: 'gallery/photo4.jpg' },
