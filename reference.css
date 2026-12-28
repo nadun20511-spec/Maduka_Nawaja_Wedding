@@ -60,7 +60,7 @@ main{position:relative;z-index:1}.section{background:#fffaf4df}.section>.floral{
 
 /* Frame gallery: rose frames, no corner roses, bigger zoom */
 #gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:auto;gap:18px;max-width:900px;margin:28px auto 0}
-#gallery-grid .gallery-photo{grid-column:auto;grid-row:auto;aspect-ratio:3/4;width:100%;padding:0;border:7px solid #c9798f;border-radius:2px;background:#fff;box-shadow:0 0 0 2px #f3cbd5,0 10px 22px #9d4e7040;cursor:zoom-in}
+#gallery-grid .gallery-photo{grid-column:auto;grid-row:auto;aspect-ratio:3/4;width:100%;padding:0;border:7px solid #eaa2b5;border-radius:2px;background:#fff;box-shadow:0 0 0 2px #f3cbd5,0 10px 22px #9d4e7040;cursor:zoom-in}
 #gallery-grid .gallery-photo:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;border-radius:2px}
 #gallery-grid .gallery-photo img{position:absolute;top:10px;left:10px;width:calc(100% - 20px);height:calc(100% - 20px);object-fit:cover;border-radius:0}
 #gallery-grid .gallery-photo::before,#gallery-grid .gallery-photo::after{display:none}
