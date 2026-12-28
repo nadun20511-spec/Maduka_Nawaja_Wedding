@@ -7,6 +7,13 @@ window.INVITATION_CONFIG = {
  sheetUrl: '',
  // Passcode for the Guest Manager.
  adminPasscode: 'Nadun@104',
+  gallery: [
+  { src: 'gallery/photo1.jpg' },
+  { src: 'gallery/photo2.jpg' },
+  { src: 'gallery/photo3.jpg' },
+  { src: 'gallery/photo4.jpg' },
+  { src: 'gallery/photo5.jpg' }
+ ],
  // ONE shared song. Add music/song.mp3, then change src to 'music/song.mp3'.
 music: { src: 'music/song.mp3', title: 'Our wedding song' }
 };
