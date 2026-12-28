@@ -73,4 +73,4 @@ main{position:relative;z-index:1}.section{background:#fffaf4df}.section>.floral{
 .lightbox figure img{width:min(1100px,94vw);height:86svh;max-width:94vw;max-height:86svh;object-fit:contain;border:0;box-shadow:none;animation:photo-zoom .35s ease}
 .lightbox-prev{left:8px}.lightbox-next{right:8px}
 @keyframes photo-zoom{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
-}
+
