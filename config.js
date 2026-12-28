@@ -6,6 +6,7 @@ window.INVITATION_CONFIG = {
  // Old sheet script (disabled): https://script.google.com/macros/s/AKfycbx4Z-AR4WMEaezzbeOj-9rffqdB7FY2455BGsXS5It6SSHnY8nwvsMOAEigued-fs99PA/exec
  sheetUrl: '',
  // Passcode for the Guest Manager.
+ adminPasscode: 'Nadun@104',
    gallery: [
   { src: 'photos/photo-1.jpg' },
   { src: 'photos/photo-2.jpg' },
